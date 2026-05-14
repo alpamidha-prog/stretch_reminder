@@ -1,0 +1,1 @@
+Create a Python script that opens a popup window every 30 minutes to remind the user to stand up and stretch. The popup should be created using tkinter and should stay on top of other windows until closed.
